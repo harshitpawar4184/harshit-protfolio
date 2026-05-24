@@ -1,0 +1,173 @@
+:root {
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text: #333333;
+  --accent: #4b2b8f;
+  --accent-light: #8b6fd1;
+  --link: aliceblue;
+  --link-visited: #46037d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: var(--accent);
+  color: white;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+}
+
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+header nav ul li a {
+  color: var(--link);
+  padding: 6px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+header nav ul li a:hover {
+  background-color: var(--accent-light);
+}
+
+/* Main layout */
+main {
+  margin: 0 auto;
+  padding: 20px;
+  max-width: 900px;
+}
+
+/* Profile section */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+  margin: 20px auto;
+  background-color: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--accent);
+}
+
+.profile-text h2 {
+  margin: 0;
+}
+
+.profile-text p {
+  margin: 4px 0;
+  color: var(--accent);
+}
+
+/* Sections */
+section {
+  margin: 25px auto;
+  padding: 20px;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 5px;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+section h3 {
+  margin-top: 0;
+  color: #2a1b6b;
+}
+
+/* Lists */
+ul, ol {
+  padding-left: 20px;
+}
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover,
+a:active {
+  text-decoration: underline;
+}
+
+/* Details / aside */
+aside {
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+aside details {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  background-color: var(--accent);
+  color: white;
+}
+
+footer a {
+  color: #ffdd57;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  header nav ul {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .profile {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-text h2 {
+    margin-top: 0;
+  }
+}

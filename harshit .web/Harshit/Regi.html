@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registration Form</title>
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- your form HTML (same as before) -->
+  <div id="formSection" class="form-container">
+    <h2>Register</h2>
+    <form id="regForm" onsubmit="showVerification(); return false;">
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" placeholder="Enter phone number" />
+      </div>
+
+      <div class="form-group">
+        <label for="age">Age</label>
+        <input type="number" id="age" placeholder="Enter age" min="1" />
+      </div>
+
+      <div class="form-group">
+        <label for="country">Country</label>
+        <select id="country">
+          <option value="">Select country</option>
+          <option value="India">India</option>
+          <option value="USA">USA</option>
+          <option value="UK">UK</option>
+          <option value="Canada">Canada</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Submit Registration</button>
+    </form>
+  </div>
+
+  <div id="successSection" class="success-screen">
+    <h2>Done! Verification successful</h2>
+    <p>Your registration has been submitted and verified.</p>
+  </div>
+
+  <script>
+    function showVerification() {
+      document.getElementById("formSection").style.display = "none";
+      document.getElementById("successSection").style.display = "block";
+    }
+  </script>
+</body>
+</html>
